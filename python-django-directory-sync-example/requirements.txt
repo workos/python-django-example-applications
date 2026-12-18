@@ -10,7 +10,7 @@ urllib3==1.26.5
 workos>=1.23.3
 python-dotenv
 enum-compat==0.0.3
-eventlet==0.31.0
+eventlet==0.40.3
 greenlet==0.4.17
 python-engineio
 python-socketio
